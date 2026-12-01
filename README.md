@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/34631374/README.md)
 # QV3 Electric Powertrain Conversion & Rear Swing-Arm Development
 
 **Vehicle electrification · Mechanical architecture · Powertrain integration · Structural FEA · Design iteration**
@@ -98,7 +97,3 @@ The following figures are selected directly from the supplied ANSYS report. They
 ![Torsional stiffness calculation and comparison](assets/fem/torsional_stiffness.jpg)
 
 *Figures are reproduced from the supplied FEM report (tec.rep.873, rev.00, 20 November 2019). The reported local stress maxima exceed the assumed 140 MPa yield strength; the source report calls for modification of the brake-caliper-support/swing-arm connection. These figures are evidence of the analysis and design-review process, not proof that the original configuration passed structural verification.*
-
-## Confidentiality
-
-Publish only information and images you are authorized to disclose. Do not upload proprietary CAD, detailed manufacturing drawings, restricted source files or confidential vehicle data without explicit permission.
